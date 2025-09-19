@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    :root{
+      --accent: red;
+    }
+    button {
+      background: var(--accent);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 10px var(--accent);
+    }
+    button:hover {
+      box-shadow: 0 0 20px var(--accent), 0 0 40px var(--accent);
+    }
+
+  </style>
+</head>
+<body>
+  <button>押してね</button>
+</body>
+</html>
